@@ -1,5 +1,6 @@
 nextdns-ip-updater
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/nextdns-ip-updater)](https://github.com/timo-reymann/nextdns-ip-updater/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/nextdns-ip-updater.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/nextdns-ip-updater)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/nextdns-ip-updater?label=version)](https://github.com/timo-reymann/nextdns-ip-updater/releases)
@@ -12,13 +13,15 @@ nextdns-ip-updater
     Simplistic container to update IP address for NextDNS - timo-reymann/nextdns-ip-updater
 </p>
 
-## Features
+## Background
 
-- supports multiple configurations
-- simple lightweight container
-- updates every 15 minutes to keep up with force disconnects etc
+Fritz!Box doesnt work well with Dual Stack Lite and NextDNS DynDNS and autoupdate only works with DynDNS in Fritz!Box.
 
-## Requirements
+Therefore I just run this container on my Pi.
+
+## Install
+
+### Requirements
 
 - none
 
@@ -36,11 +39,11 @@ services:
     restart: always
 ```
 
-## Motivation
+## Features
 
-Fritz!Box doesnt work well with Dual Stack Lite and NextDNS DynDNS and autoupdate only works with DynDNS in Fritz!Box.
-
-Therefore I just run this container on my Pi.
+- supports multiple configurations
+- simple lightweight container
+- updates every 15 minutes to keep up with force disconnects etc
 
 ## Contributing
 
@@ -74,3 +77,6 @@ make build
 
 <!-- Are there alternatives to use? - List them here -->
 
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
