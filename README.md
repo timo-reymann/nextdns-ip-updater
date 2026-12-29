@@ -1,5 +1,11 @@
 nextdns-ip-updater
 ===
+
+<p align="center">
+	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/nextdns-ip-updater/main/.github/images/logo.png">
+    <br />
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/nextdns-ip-updater)](https://github.com/timo-reymann/nextdns-ip-updater/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/nextdns-ip-updater.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/nextdns-ip-updater)
@@ -8,8 +14,6 @@ nextdns-ip-updater
 [![pre-commit](https://img.shields.io/badge/%E2%9A%93%20%20pre--commit-enabled-success)](https://pre-commit.com/)
 
 <p align="center">
-	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/nextdns-ip-updater/main/.github/images/logo.png">
-    <br />
     Simplistic container to update IP address for NextDNS - timo-reymann/nextdns-ip-updater
 </p>
 
