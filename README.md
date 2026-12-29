@@ -41,11 +41,38 @@ services:
     restart: always
 ```
 
+### Docker Compose jobs (cron mode)
+
+Since Compose 5.8.0 the container can also run as a [one-shot job on a cron
+schedule](https://docs.docker.com/compose/how-tos/jobs/) instead of an always-running
+service. Add `--once` and the updater runs a single update and exits — Docker Engine
+keeps the run record including the exit code (non-zero if any config id failed):
+
+```yaml
+jobs:
+  nextdns-ip-updater:
+    image: timoreymann/nextdns-ip-updater:latest
+    mem_limit: 16m
+    environment:
+      NEXTDNS_CONFIG_ID: <configIdsSeperatedByComma>
+      NEXTDNS_ACCOUNT_ID: <accountId>
+    command: ["--once"]
+    triggers:
+      schedule:
+        - cron: "*/15 * * * *"
+```
+
+> [!IMPORTANT]
+> Compose jobs are experimental and require the
+> [`org.mobyproject.jobs.v0` extension](https://docs.docker.com/engine/daemon/jobs/#turn-on-the-jobs-extension)
+> to be enabled in Docker Engine (daemon.json + restart).
+
 ## Features
 
 - supports multiple configurations
 - simple lightweight container
 - updates every 15 minutes to keep up with force disconnects etc
+- one-shot mode (`--once` or `NEXTDNS_ONCE=true`) with non-zero exit code on failure, for Compose jobs and other schedulers
 
 ## Contributing
 
